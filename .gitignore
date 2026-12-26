@@ -1,0 +1,30 @@
+# Python
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*.pyc
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+*.exe
+*.spec
+pip-log.txt
+pip-delete-this-directory.txt
+
+# CatPet runtime data
+CatPet/memory.json
+*.bad
+*.tmp
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
