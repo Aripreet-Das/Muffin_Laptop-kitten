@@ -27,6 +27,82 @@ Re-cut animation frames: `py -m pip install pillow numpy scipy`, then `py extrac
 
 ---
 
+## 🪟 Installation — Windows
+
+### Option 1: Quick run (recommended)
+
+1. **Install Python**
+   - Download Python from [python.org](https://www.python.org/downloads/windows/).
+   - Run the installer and **check "Add Python to PATH"** before clicking Install.
+   - Restart your terminal/command prompt after installing.
+
+2. **Get the project**
+   - Download this repo as a ZIP and extract it, or clone it:
+     ```
+     git clone https://github.com/Aripreet-Das/Muffin_Laptop-kitten.git
+     cd Muffin_Laptop-kitten
+     ```
+
+3. **Launch the cat**
+   - Double-click **`run.bat`**.
+   - The first time, it will install `PySide6` automatically (you'll see a black window briefly — that's normal).
+   - Once it finishes, a small cat appears on your desktop.
+
+### Option 2: Build a standalone `.exe`
+
+1. Follow steps 1–2 above.
+2. Double-click **`build_exe.bat`**.
+   - This installs `PyInstaller` and bundles the cat into a single `.exe`.
+3. When it's done, open `dist\companion.exe`.
+   - You can move that `.exe` anywhere and run it without Python installed.
+
+### Controls on Windows
+
+- Click = play or jump (wakes a sleeping cat)
+- Drag = move the cat around
+- Right-click = chase cursor, sleep, stretch, size, open/switch apps, personality, attention, memory, quit
+
+---
+
+## 🍎 Installation — macOS
+
+### Prerequisites
+
+1. **Install Python**
+   - Download Python from [python.org](https://www.python.org/downloads/macos/), or install via Homebrew:
+     ```
+     brew install python@3.11
+     ```
+   - Make sure `python3` and `pip3` are available in your terminal.
+
+2. **Get the project**
+   ```
+   git clone https://github.com/Aripreet-Das/Muffin_Laptop-kitten.git
+   cd Muffin_Laptop-kitten
+   ```
+
+3. **Install dependencies**
+   ```
+   python3 -m pip install PySide6
+   ```
+
+4. **Launch the cat**
+   ```
+   python3 companion.py
+   ```
+   - If the cat doesn't appear in the foreground, try running with `pythonw`:
+     ```
+     pythonw companion.py
+     ```
+
+### ⚠️ macOS notes
+
+- `windows.py` (which handles listing open windows and polite close requests) uses Windows-only APIs (`ctypes.windll`), so **app switching and close-request features are disabled on macOS**. The cat still walks, chases your cursor, sleeps, plays, and has full personality/memory.
+- The first time you run it, macOS may ask for permission under **System Settings → Privacy & Security → Accessibility** or **Screen Recording** so the cat can draw over other windows. Grant it if prompted.
+- On Apple Silicon (M1/M2/M3), Python from python.org works natively. If you use a Rosetta terminal, install the matching Python build.
+
+---
+
 ...right, where was I. Oh no.
 
 Muffin just stepped on my keyboard.
