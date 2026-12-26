@@ -1,5 +1,7 @@
 # 🐱 CatPet — Desktop Cat
 
+<img width="2056" height="1329" alt="image" src="https://github.com/user-attachments/assets/2ee0b763-76c1-470e-9b11-7936c15b704c" />
+
 A little cat that lives on your desktop. Built with Python and PySide6, it walks around your screen, chases your cursor, sleeps on the taskbar, jumps and plays when you click, and has its own personality, moods, and memory.
 
 ## What it does
@@ -105,6 +107,8 @@ Re-cut animation frames: `py -m pip install pillow numpy scipy`, then `py extrac
 
 ...right, where was I. Oh no.
 
+<img width="1199" height="1312" alt="Fluffy Pixel Cat Sticker" src="https://github.com/user-attachments/assets/d485fb42-c4a3-49ee-bd1e-54ca3f124340" />
+
 Muffin just stepped on my keyboard.
 
 `asdfghjkl;'[]qwertyuiopzxcvbnm,./1234567890-= ASDFGHJKL"LKJHGFDS a;slkdjfhg;lkjhgfds MUFFIN NO — get off — dfghjkl;oiuytrewq p0o9i8u7y6t5r4e3w2q1 sdflkjhgfdsa — I can't move him — he's sitting right on the enter key — mnbvcxzlkjhgfdsapoiuytrewq — MUFFIN — please — a;lskdjfhg;laksjdhg —`
@@ -124,4 +128,4 @@ Right. Anyway.
 
 ---
 
-2.0: right-click for apps, personality, attention and memory. Close requests work only for apps you allow, and always ask first.
+right-click for apps, personality, attention and memory. Close requests work only for apps you allow, and always ask first.
